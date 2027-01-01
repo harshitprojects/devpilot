@@ -1,0 +1,16 @@
+{
+  "name": "devpilot",
+  "version": "0.1.0",
+  "description": "A local-first Node.js project setup diagnostic tool",
+  "type": "module",
+  "bin": {
+    "devpilot": "./bin/devpilot.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
