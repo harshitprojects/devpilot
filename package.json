@@ -1,5 +1,5 @@
 {
-  "name": "devpilot",
+  "name": "devpilot-doctor",
   "version": "0.1.0",
   "description": "A local-first Node.js project setup diagnostic tool",
   "type": "module",
